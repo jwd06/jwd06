@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=jwd06&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F268443288%3Fu%3D3c0bfc465d42341749fda5de89cc6728d624e939%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=jwd06&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F268443288%3Fu%3D3c0bfc465d42341749fda5de89cc6728d624e939%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Jawad Hossain's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="map-light.svg" />
+  <img src="map-dark.svg" width="100%" alt="A map of Jawad Hossain's projects" />
 </picture>
 
 <img src="tech_stack.svg" width="100%" alt="Tech stack" />
