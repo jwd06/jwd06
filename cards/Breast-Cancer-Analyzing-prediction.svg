@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">
+<rect x=".5" y=".5" width="419" height="159" rx="10" fill="#f6f0e1" stroke="#d9cfb8"/>
+<text x="22" y="36" font-size="15" font-weight="700" fill="#1f2a44">Breast-Cancer-Analyzing-prediction</text>
+<text x="22" y="66" font-size="12.5" fill="#5a6478">XGBoost model that flags higher-risk breast</text><text x="22" y="86" font-size="12.5" fill="#5a6478">cancer patients, with SHAP explaining each</text><text x="22" y="106" font-size="12.5" fill="#5a6478">prediction.</text>
+<circle cx="28" cy="137" r="6" fill="#DA5B0B"/>
+<text x="42" y="141" font-size="11.5" letter-spacing=".1em" fill="#5a6478">JUPYTER NOTEBOOK</text>
+</svg>
