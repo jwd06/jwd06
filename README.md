@@ -3,8 +3,11 @@
   <img src="map-dark.svg" width="100%" alt="A map of Jawad Hossain's projects" />
 </picture>
 
+### Tech Stack
+
 <img src="tech_stack.svg" width="100%" alt="Tech stack" />
 
+### About Me
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=jwd06&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/atlas-about?username=jwd06&mode=dark&v=2026-11-11" width="100%" alt="About Jawad Hossain: &amp;lt;Me&amp;gt; · &amp;lt;Builder/&amp;gt; · &amp;lt;Learner/&amp;gt; · &amp;lt;/ME&amp;gt;" />
